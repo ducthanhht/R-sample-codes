@@ -1,0 +1,14 @@
+# DATA STRUCTURE
+# vector: [ ] by index positions, names (if named) or conditions.
+# matrix: [ ] by index, names or condition
+# data.frame: row and column indices, column names [],[[]], or $ operator.
+# list: [[ ]] for individual elements or single brackets [ ] to return a sublist. 
+# array: like matrix, a multi-dimensional generalization of a matrix. 
+# data.table package: optimized data frames for large datasets, 
+#- similar syntax to data frames but with enhanced performance, for fast extraction.
+# factor: like vector, levels() 
+
+myplot+geom_point(aes(size=BudgetMillions))+
+  geom_smooth()+
+  facet_grid(Genre~Year)+
+  coord_cartesian(ylim=c(0,100))
