@@ -1,5 +1,5 @@
 # Parental Investment and Child Development
-This program produces graphs of self-productivity, cross-productivity, dynamic complementarity between investments and cognitive skills for my Ph.D paper: Parental Investment and Child Development.
+This program produces graphs of self-productivity, cross-productivity, dynamic complementarity between investments and cognitive skills for my working paper: Parental Investment and Child Development.
 
 Data:
 1. Factors.csv contains the grid of values of factors (cognitive skills, noncognitive skills, health and investment which are individual-specifically, randomly drawn from the estimated distributions of these factors.
