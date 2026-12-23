@@ -2,7 +2,7 @@
 ###################################################################
 # Description: This program produces graphs of self-productivity,
 # cross-productivity, and dynamic complementarity between Investments 
-# and cognitive skills for my Ph.D paper: Parental Investment and Child Development
+# and cognitive skills for my working paper: Parental Investment and Child Development.
 ###################################################################
 
 ###################################################################
